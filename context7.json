@@ -1,0 +1,5 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "federal-closings",
+  "description": "The days US federal offices are closed: the eleven legal public holidays of 5 U.S.C. 6103(a) with the day off OPM prints for 2026 to 2028 (computed from the statute for other years from 2021), and 20 closings the President ordered from 1997 to 2026 (Christmas Eve, the day after Christmas, days of mourning; four half days), each with the sentence of the statute, OPM schedule or Federal Register order that says so. day(date) says open or closed and why; holidays(year), closings(year), isClosed, isBusinessDay, addBusinessDays, nextBusinessDay and businessDaysBetween count federal business days, with { orderedClosings: false } to treat an ordered closing as a business day; sources lists every document and the day it was read."
+}

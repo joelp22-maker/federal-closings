@@ -1,0 +1,45 @@
+{
+  "name": "federal-closings",
+  "version": "0.1.0",
+  "description": "US federal holidays and the days the President closed federal offices by executive order (Christmas Eve, days of mourning), each with the statute, OPM schedule or Federal Register sentence that says so; counts federal business days",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "federal-closings": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "cli.js",
+    "data.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "federal-holidays",
+    "us-holidays",
+    "holidays",
+    "business-days",
+    "working-days",
+    "opm",
+    "executive-order",
+    "christmas-eve",
+    "bank-holidays",
+    "deadline",
+    "payroll",
+    "5-usc-6103"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joelp22-maker/federal-closings.git"
+  },
+  "homepage": "https://referencesource.org/federal-holidays-and-closings/",
+  "license": "CC0-1.0",
+  "engines": {
+    "node": ">=14"
+  }
+}

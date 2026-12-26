@@ -1,0 +1,495 @@
+{
+ "read": "2026-12-16",
+ "table": "https://referencesource.org/federal-holidays-and-closings/",
+ "statute": {
+  "source": "https://www.govinfo.gov/link/uscode/5/6103?type=usc&year=mostrecent&link-type=html",
+  "quote": "(a) The following are legal public holidays: New Year's Day, January 1. Birthday of Martin Luther King, Jr., the third Monday in January. Washington's Birthday, the third Monday in February. Memorial Day, the last Monday in May. Juneteenth National Independence Day, June 19. Independence Day, July 4. Labor Day, the first Monday in September. Columbus Day, the second Monday in October. Veterans Day, November 11. Thanksgiving Day, the fourth Thursday in November. Christmas Day, December 25.",
+  "document": "5 U.S.C. 6103(a), the list of legal public holidays, as published by the Government Publishing Office"
+ },
+ "opm_years": [
+  2026,
+  2027,
+  2028
+ ],
+ "holidays": [
+  {
+   "date": "2026-01-01",
+   "name": "New Year's Day",
+   "schedule_year": 2026,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Thursday, January 01 | New Year’s Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2026 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/new-year-s-day-2026/"
+  },
+  {
+   "date": "2026-01-19",
+   "name": "Birthday of Martin Luther King, Jr.",
+   "schedule_year": 2026,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, January 19 | Birthday of Martin Luther King, Jr.",
+   "document": "the Office of Personnel Management's federal holidays page, 2026 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/martin-luther-king-jr-day-2026/"
+  },
+  {
+   "date": "2026-02-16",
+   "name": "Washington's Birthday",
+   "schedule_year": 2026,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, February 16 * | Washington’s Birthday",
+   "document": "the Office of Personnel Management's federal holidays page, 2026 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/presidents-day-washington-s-birthday-2026/"
+  },
+  {
+   "date": "2026-05-25",
+   "name": "Memorial Day",
+   "schedule_year": 2026,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, May 25 | Memorial Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2026 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/memorial-day-2026/"
+  },
+  {
+   "date": "2026-06-19",
+   "name": "Juneteenth National Independence Day",
+   "schedule_year": 2026,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Friday, June 19 | Juneteenth National Independence Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2026 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/juneteenth-2026/"
+  },
+  {
+   "date": "2026-07-03",
+   "name": "Independence Day",
+   "schedule_year": 2026,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Friday, July 03 ** | Independence Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2026 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/independence-day-2026/"
+  },
+  {
+   "date": "2026-09-07",
+   "name": "Labor Day",
+   "schedule_year": 2026,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, September 07 | Labor Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2026 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/labor-day-2026/"
+  },
+  {
+   "date": "2026-10-12",
+   "name": "Columbus Day",
+   "schedule_year": 2026,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, October 12 | Columbus Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2026 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/columbus-day-2026/"
+  },
+  {
+   "date": "2026-11-11",
+   "name": "Veterans Day",
+   "schedule_year": 2026,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Wednesday, November 11 | Veterans Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2026 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/veterans-day-2026/"
+  },
+  {
+   "date": "2026-11-26",
+   "name": "Thanksgiving Day",
+   "schedule_year": 2026,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Thursday, November 26 | Thanksgiving Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2026 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/thanksgiving-day-2026/"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Christmas Day",
+   "schedule_year": 2026,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Friday, December 25 | Christmas Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2026 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-day-2026/"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "New Year's Day",
+   "schedule_year": 2027,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Friday, January 01 | New Year’s Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2027 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/new-year-s-day-2027/"
+  },
+  {
+   "date": "2027-01-18",
+   "name": "Birthday of Martin Luther King, Jr.",
+   "schedule_year": 2027,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, January 18 | Birthday of Martin Luther King, Jr.",
+   "document": "the Office of Personnel Management's federal holidays page, 2027 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/martin-luther-king-jr-day-2027/"
+  },
+  {
+   "date": "2027-02-15",
+   "name": "Washington's Birthday",
+   "schedule_year": 2027,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, February 15 * | Washington’s Birthday",
+   "document": "the Office of Personnel Management's federal holidays page, 2027 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/presidents-day-washington-s-birthday-2027/"
+  },
+  {
+   "date": "2027-05-31",
+   "name": "Memorial Day",
+   "schedule_year": 2027,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, May 31 | Memorial Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2027 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/memorial-day-2027/"
+  },
+  {
+   "date": "2027-06-18",
+   "name": "Juneteenth National Independence Day",
+   "schedule_year": 2027,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Friday, June 18 ** | Juneteenth National Independence Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2027 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/juneteenth-2027/"
+  },
+  {
+   "date": "2027-07-05",
+   "name": "Independence Day",
+   "schedule_year": 2027,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, July 05 ** | Independence Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2027 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/independence-day-2027/"
+  },
+  {
+   "date": "2027-09-06",
+   "name": "Labor Day",
+   "schedule_year": 2027,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, September 06 | Labor Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2027 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/labor-day-2027/"
+  },
+  {
+   "date": "2027-10-11",
+   "name": "Columbus Day",
+   "schedule_year": 2027,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, October 11 | Columbus Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2027 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/columbus-day-2027/"
+  },
+  {
+   "date": "2027-11-11",
+   "name": "Veterans Day",
+   "schedule_year": 2027,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Thursday, November 11 | Veterans Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2027 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/veterans-day-2027/"
+  },
+  {
+   "date": "2027-11-25",
+   "name": "Thanksgiving Day",
+   "schedule_year": 2027,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Thursday, November 25 | Thanksgiving Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2027 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/thanksgiving-day-2027/"
+  },
+  {
+   "date": "2027-12-24",
+   "name": "Christmas Day",
+   "schedule_year": 2027,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Friday, December 24 ** | Christmas Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2027 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-day-2027/"
+  },
+  {
+   "date": "2027-12-31",
+   "name": "New Year's Day",
+   "schedule_year": 2028,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Friday, December 31 * | New Year’s Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2028 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/new-year-s-day-2028/"
+  },
+  {
+   "date": "2028-01-17",
+   "name": "Birthday of Martin Luther King, Jr.",
+   "schedule_year": 2028,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, January 17 | Birthday of Martin Luther King, Jr.",
+   "document": "the Office of Personnel Management's federal holidays page, 2028 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/martin-luther-king-jr-day-2028/"
+  },
+  {
+   "date": "2028-02-21",
+   "name": "Washington's Birthday",
+   "schedule_year": 2028,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, February 21 ** | Washington’s Birthday",
+   "document": "the Office of Personnel Management's federal holidays page, 2028 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/presidents-day-washington-s-birthday-2028/"
+  },
+  {
+   "date": "2028-05-29",
+   "name": "Memorial Day",
+   "schedule_year": 2028,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, May 29 | Memorial Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2028 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/memorial-day-2028/"
+  },
+  {
+   "date": "2028-06-19",
+   "name": "Juneteenth National Independence Day",
+   "schedule_year": 2028,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, June 19 | Juneteenth National Independence Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2028 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/juneteenth-2028/"
+  },
+  {
+   "date": "2028-07-04",
+   "name": "Independence Day",
+   "schedule_year": 2028,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Tuesday, July 04 | Independence Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2028 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/independence-day-2028/"
+  },
+  {
+   "date": "2028-09-04",
+   "name": "Labor Day",
+   "schedule_year": 2028,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, September 04 | Labor Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2028 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/labor-day-2028/"
+  },
+  {
+   "date": "2028-10-09",
+   "name": "Columbus Day",
+   "schedule_year": 2028,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, October 09 | Columbus Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2028 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/columbus-day-2028/"
+  },
+  {
+   "date": "2028-11-10",
+   "name": "Veterans Day",
+   "schedule_year": 2028,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Friday, November 10 * | Veterans Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2028 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/veterans-day-2028/"
+  },
+  {
+   "date": "2028-11-23",
+   "name": "Thanksgiving Day",
+   "schedule_year": 2028,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Thursday, November 23 | Thanksgiving Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2028 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/thanksgiving-day-2028/"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day",
+   "schedule_year": 2028,
+   "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+   "quote": "Monday, December 25 | Christmas Day",
+   "document": "the Office of Personnel Management's federal holidays page, 2028 Holiday Schedule",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-day-2028/"
+  }
+ ],
+ "closings": [
+  {
+   "date": "1997-12-26",
+   "name": "Day after Christmas",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/1997/11/28/97-31456.txt",
+   "quote": "All executive departments and agencies shall be closed and their employees excused from duty on Friday, December 26, 1997, the day following Christmas Day, except as provided in section 2 below.",
+   "document": "the executive order of 25 November 1997 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/day-after-christmas-1997/"
+  },
+  {
+   "date": "1998-12-24",
+   "name": "Christmas Eve",
+   "half_day": true,
+   "source": "https://www.federalregister.gov/documents/full_text/text/1998/12/22/98-34034.txt",
+   "quote": "All executive departments and agencies of the Federal Government shall be closed and their employees excused from duty for the last half of the scheduled workday on Christmas Eve, December 24, 1998, except as provided in section 2 below.",
+   "document": "the executive order of 17 December 1998 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-eve-1998/"
+  },
+  {
+   "date": "2001-12-24",
+   "name": "Christmas Eve",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2001/12/10/01-30624.txt",
+   "quote": "All executive branch departments and agencies of the Federal Government shall be closed and their employees excused from duty on Monday, December 24, 2001, the day before Christmas Day, except as provided in section 2 below.",
+   "document": "the executive order of 5 December 2001 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-eve-2001/"
+  },
+  {
+   "date": "2002-12-24",
+   "name": "Christmas Eve",
+   "half_day": true,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2002/12/23/02-32518.txt",
+   "quote": "All executive branch departments and agencies of the Federal Government shall be closed and their employees excused from duty for the last half of the scheduled workday on Tuesday, December 24, 2002, the day before Christmas Day, except as provided in section 2 below.",
+   "document": "the executive order of 19 December 2002 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-eve-2002/"
+  },
+  {
+   "date": "2003-12-26",
+   "name": "Day after Christmas",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2003/12/12/03-30913.txt",
+   "quote": "All executive branch departments and agencies of the Federal Government shall be closed and their employees excused from duty on Friday, December 26, 2003, the day after Christmas Day, except as provided in section 2 below.",
+   "document": "the executive order of 9 December 2003 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/day-after-christmas-2003/"
+  },
+  {
+   "date": "2007-12-24",
+   "name": "Christmas Eve",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2007/12/11/07-6022.txt",
+   "quote": "All executive branch departments and agencies of the Federal Government shall be closed and their employees excused from duty on Monday, December 24, 2007, the day before Christmas Day, except as provided in section 2 below.",
+   "document": "the executive order of 6 December 2007 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-eve-2007/"
+  },
+  {
+   "date": "2008-12-26",
+   "name": "Day after Christmas",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2008/12/16/E8-30042.txt",
+   "quote": "All executive branch departments and agencies of the Federal Government shall be closed and their employees excused from duty on Friday, December 26, 2008, the day after Christmas Day, except as provided in section 2 of this order.",
+   "document": "the executive order of 12 December 2008 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/day-after-christmas-2008/"
+  },
+  {
+   "date": "2009-12-24",
+   "name": "Christmas Eve",
+   "half_day": true,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2009/12/16/E9-30020.txt",
+   "quote": "All executive branch departments and agencies of the Federal Government shall be closed and their employees excused from duty for the last half of the scheduled workday on Thursday, December 24, 2009, the day before Christmas Day, except as provided in section 2 of this order.",
+   "document": "the executive order of 11 December 2009 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-eve-2009/"
+  },
+  {
+   "date": "2012-12-24",
+   "name": "Christmas Eve",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2012/12/28/2012-31225.txt",
+   "quote": "All executive branch departments and agencies of the Federal Government shall be closed and their employees excused from duty on Monday, December 24, 2012, the day before Christmas Day, except as provided in section 2 of this order.",
+   "document": "the executive order of 21 December 2012 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-eve-2012/"
+  },
+  {
+   "date": "2014-12-26",
+   "name": "Day after Christmas",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2014/12/10/2014-29121.txt",
+   "quote": "All executive branch departments and agencies of the Federal Government shall be closed and their employees excused from duty on Friday, December 26, 2014, the day after Christmas Day, except as provided in section 2 of this order.",
+   "document": "the executive order of 5 December 2014 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/day-after-christmas-2014/"
+  },
+  {
+   "date": "2015-12-24",
+   "name": "Christmas Eve",
+   "half_day": true,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2015/12/16/2015-31749.txt",
+   "quote": "All executive branch departments and agencies of the Federal Government shall be closed and their employees excused from duty for the last half of the scheduled workday on Thursday, December 24, 2015, the day before Christmas Day, except as provided in section 2 of this order.",
+   "document": "the executive order of 11 December 2015 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-eve-2015/"
+  },
+  {
+   "date": "2018-12-05",
+   "name": "National day of mourning",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2018/12/04/2018-26552.txt",
+   "quote": "All executive departments and agencies of the Federal Government shall be closed on December 5, 2018, as a mark of respect for George Herbert Walker Bush, the forty-first President of the United States.",
+   "document": "the executive order of 1 December 2018 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/national-day-of-mourning-2018/"
+  },
+  {
+   "date": "2018-12-24",
+   "name": "Christmas Eve",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2018/12/21/2018-27945.txt",
+   "quote": "All executive departments and agencies of the Federal Government shall be closed and their employees excused from duty on Monday, December 24, 2018, the day before Christmas Day.",
+   "document": "the executive order of 18 December 2018 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-eve-2018/"
+  },
+  {
+   "date": "2019-12-24",
+   "name": "Christmas Eve",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2019/12/20/2019-27678.txt",
+   "quote": "All executive departments and agencies of the Federal Government shall be closed and their employees excused from duty on Tuesday, December 24, 2019, the day before Christmas Day.",
+   "document": "the executive order of 17 December 2019 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-eve-2019/"
+  },
+  {
+   "date": "2020-12-24",
+   "name": "Christmas Eve",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2020/12/16/2020-27807.txt",
+   "quote": "All executive departments and agencies of the Federal Government shall be closed and their employees excused from duty on Thursday, December 24, 2020, the day before Christmas Day.",
+   "document": "the executive order of 11 December 2020 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-eve-2020/"
+  },
+  {
+   "date": "2024-12-24",
+   "name": "Christmas Eve",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2024/12/26/2024-31143.txt",
+   "quote": "All executive departments and agencies of the Federal Government shall be closed and their employees excused from duty on Tuesday, December 24, 2024, the day before Christmas Day.",
+   "document": "the executive order of 18 December 2024 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-eve-2024/"
+  },
+  {
+   "date": "2025-01-09",
+   "name": "National day of mourning",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2025/01/03/2024-31766.txt",
+   "quote": "All executive departments and agencies of the Federal Government shall be closed on January 9, 2025, as a mark of respect for James Earl Carter, Jr., the thirty-ninth President of the United States.",
+   "document": "the executive order of 30 December 2024 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/national-day-of-mourning-2025/"
+  },
+  {
+   "date": "2025-12-24",
+   "name": "Christmas Eve",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2025/12/23/2025-23847.txt",
+   "quote": "All executive departments and agencies of the Federal Government shall be closed and their employees excused from duty on Wednesday, December 24, 2025, and Friday, December 26, 2025, the day before and the day following Christmas Day, respectively.",
+   "document": "the executive order of 18 December 2025 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-eve-2025/"
+  },
+  {
+   "date": "2025-12-26",
+   "name": "Day after Christmas",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2025/12/23/2025-23847.txt",
+   "quote": "All executive departments and agencies of the Federal Government shall be closed and their employees excused from duty on Wednesday, December 24, 2025, and Friday, December 26, 2025, the day before and the day following Christmas Day, respectively.",
+   "document": "the executive order of 18 December 2025 closing executive departments and agencies, as printed in the Federal Register",
+   "page": "https://referencesource.org/federal-holidays-and-closings/day-after-christmas-2025/"
+  },
+  {
+   "date": "2026-12-24",
+   "name": "Christmas Eve",
+   "half_day": false,
+   "source": "https://www.federalregister.gov/documents/full_text/text/2026/12/17/2026-25792.txt",
+   "quote": "All executive departments and agencies of the Federal Government shall be closed and their employees excused from duty on Thursday, December 24, 2026, the day before Christmas Day.",
+   "document": "the executive order of 11 December 2026 closing executive departments and agencies on 24 December 2026, as printed in the Federal Register of 17 December 2026",
+   "page": "https://referencesource.org/federal-holidays-and-closings/christmas-eve-2026/"
+  }
+ ]
+}
